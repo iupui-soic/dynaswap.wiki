@@ -4,12 +4,12 @@ Below is a table of contents with links to the pages in this wiki and a descript
 
 | Wiki Page | Description|
 |-----------|------------|
-|[Introduction](https://github.com/iupui-soic/dynaswap/wiki/2.-Introduction)| A brief overview of the Dynaswap project|
-|[Architecture](https://github.com/iupui-soic/dynaswap/wiki/3.-Architecture)| A basic outline of Dynaswap's project design|
+|[Introduction](https://github.com/iupui-soic/dynaswap/wiki/1.-Introduction)| A brief overview of the Dynaswap project|
+|[Architecture](https://github.com/iupui-soic/dynaswap/wiki/2.-Architecture)| A basic outline of Dynaswap's project design|
 |[CodeBase](https://github.com/iupui-soic/dynaswap/wiki/3.-GitHub-Codebase)| A quick introduction to the different elements in the GitHub codebase|
 |[Deploying a Jetstream VM](https://github.com/iupui-soic/dynaswap/wiki/4.-How-to-deploy-the-image-into-a-Jetstream-VM)| A guide on how to deploy a virtual machine with Dynaswap's image on Jetstream |
 |[Adding users](https://github.com/iupui-soic/dynaswap/wiki/5.-To-add-users-to-share-a-VM)| A guide on how to add users to a virtual machine on Jetstream|
-|[OpenMRS-base release notes](https://github.com/iupui-soic/dynaswap/wiki/4.-Release-notes-for-openmrs-base) | Details of what was changed in each release of the openmrs-base image. |
+|[OpenMRS-base release notes](https://github.com/iupui-soic/dynaswap/wiki/6.-Release-notes-for-openmrs-base) | Details of what was changed in each release of the openmrs-base image. |
 
 
 
